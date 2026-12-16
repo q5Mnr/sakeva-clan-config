@@ -1,10 +1,22 @@
-﻿# Sakeva Clan config
+# Конфиг Sakeva Clan
 
-Edit `config.json` on GitHub (only your account has write access).
-The mod reads this file automatically; no server access required.
+Здесь лежит общий конфиг мода. Редактируй `config.json` прямо на GitHub — у всех игроков с модом изменения подтянутся автоматически.
 
-- `color`: nickname color (`#RRGGBB`)
-- `showIcon`: show icon before nickname
-- `enabled`: enable decoration
-- `nameTags`: clan tags in nicknames, e.g. `[SK]`
-- `manualMembers`: optional list of exact nicknames/UUIDs
+```json
+{
+  "color": "#55FFFF",
+  "showIcon": true,
+  "enabled": true,
+  "nameTags": ["[SK]"],
+  "manualMembers": []
+}
+```
+
+- `color` — цвет ника (`#RRGGBB`).
+- `showIcon` — иконка перед ником.
+- `enabled` — включён ли мод.
+- `nameTags` — тег в нике, по которомуmod считает игрока своим. Можно несколько.
+- `manualMembers` — точные ники/UUID на всякий случай.
+
+Ссылка, которую использует мод:
+`https://raw.githubusercontent.com/q5Mnr/sakeva-clan-config/main/config.json`
