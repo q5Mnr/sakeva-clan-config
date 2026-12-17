@@ -1,7 +1,13 @@
 ﻿{
+  "enabled": true,
   "color": "#D32F2F",
   "showIcon": true,
-  "enabled": true,
-  "nameTags": ["[MAF]"],
+  "showPrefix": true,
+  "prefix": "[MAF] ",
+  "autoAddPlayers": true,
+  "autoAddRequireTag": true,
+  "nameTags": [
+    "[MAF]"
+  ],
   "manualMembers": []
 }
