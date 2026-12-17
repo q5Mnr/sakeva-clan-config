@@ -1,4 +1,4 @@
-﻿{
+{
   "enabled": true,
   "color": "#D32F2F",
   "showIcon": false,
@@ -9,5 +9,7 @@
   "nameTags": [
     "[MAF]"
   ],
-  "manualMembers": []
+  "manualMembers": [
+    "Q5mNr"
+  ]
 }
